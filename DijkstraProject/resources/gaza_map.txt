@@ -1,0 +1,81 @@
+31 51
+Beit_Lahiya 31.5500 34.5000
+Beit_Hanoun 31.5386 34.5372
+Jabaliya 31.5281 34.4831
+Gaza_City 31.5017 34.4667
+Shati_Camp 31.5214 34.4503
+Nuseirat 31.4475 34.3928
+Bureij 31.4395 34.4029
+Maghazi 31.4214 34.3854
+Deir_al_Balah 31.4189 34.3517
+Khan_Younis 31.3402 34.3063
+Rafah 31.2725 34.2586
+Abasan 31.3208 34.3544
+Khuzaa 31.3092 34.3711
+Bani_Suhaila 31.3347 34.3308
+Al_Qarara 31.3703 34.3542
+Al_Musaddar 31.3956 34.3703
+Al_Zawayda 31.4503 34.3797
+Al_Mughraqa 31.4681 34.3928
+Wadi_Gaza 31.4564 34.4114
+Al_Saftawi 31.5083 34.4414
+Tal_al_Hawa 31.4867 34.4439
+Al_Rimal 31.5064 34.4647
+Jabalia_Camp 31.5228 34.4831
+Al_Tuffah 31.5022 34.4789
+Zeitoun 31.4958 34.4750
+INT_NorthJunction 31.5350 34.5150
+INT_JabaliyaNorth 31.5320 34.4720
+INT_GazaNorth 31.5150 34.4580
+INT_SalahaddinMid 31.4700 34.4100
+INT_SalahaddinSouth 31.4050 34.3650
+INT_KhanYounisNorth 31.3600 34.3200
+Beit_Lahiya Beit_Hanoun
+Beit_Lahiya INT_NorthJunction
+Beit_Hanoun INT_NorthJunction
+INT_NorthJunction Jabaliya
+Jabaliya INT_JabaliyaNorth
+INT_JabaliyaNorth Jabalia_Camp
+INT_JabaliyaNorth INT_GazaNorth
+INT_GazaNorth Al_Saftawi
+INT_GazaNorth Gaza_City
+Al_Saftawi Shati_Camp
+Al_Saftawi Al_Rimal
+Shati_Camp Gaza_City
+Gaza_City Al_Rimal
+Gaza_City Al_Tuffah
+Al_Rimal Tal_al_Hawa
+Al_Tuffah Zeitoun
+Zeitoun Tal_al_Hawa
+Jabalia_Camp Al_Tuffah
+Jabalia_Camp Jabaliya
+Tal_al_Hawa Al_Mughraqa
+Al_Mughraqa INT_SalahaddinMid
+INT_SalahaddinMid Wadi_Gaza
+INT_SalahaddinMid Al_Zawayda
+Wadi_Gaza Bureij
+Al_Zawayda Nuseirat
+Al_Zawayda Al_Musaddar
+Nuseirat Bureij
+Bureij Maghazi
+Maghazi INT_SalahaddinSouth
+INT_SalahaddinSouth Deir_al_Balah
+INT_SalahaddinSouth Al_Musaddar
+Al_Musaddar Al_Qarara
+Al_Qarara Bani_Suhaila
+Al_Qarara Deir_al_Balah
+Deir_al_Balah INT_KhanYounisNorth
+INT_KhanYounisNorth Khan_Younis
+INT_KhanYounisNorth Al_Qarara
+Khan_Younis Bani_Suhaila
+Khan_Younis Abasan
+Khan_Younis Rafah
+Abasan Khuzaa
+Khuzaa Rafah
+Al_Mughraqa Al_Zawayda
+Bani_Suhaila Al_Qarara
+INT_GazaNorth Jabaliya
+Al_Mughraqa Wadi_Gaza
+Al_Zawayda Maghazi
+INT_SalahaddinMid Bureij
+Al_Tuffah Al_Rimal
